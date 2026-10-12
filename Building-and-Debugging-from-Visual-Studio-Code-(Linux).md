@@ -729,7 +729,7 @@ For real hardware (e.g., STM32F4-DISCO board with a J-Link probe), add a new con
       "request": "launch", // "attach" also supported
       "program": "${command:cmake.launchTargetPath}",
       "stopOnEntry": true,
-      "workbenchPath": "/opt/iarsystems/bxarm",
+      "workbenchPath": "/opt/iar/cxarm",
       "target": "arm",
       "driver": "J-Link",
       "leaveTargetRunning": false,
