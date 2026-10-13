@@ -9,5 +9,5 @@ Fundamentally, search and replace the installation paths in the following files:
 ### IAR Embedded Workbench for Arm v10.xx.x on Windows
 When installed on its default location, replace `/opt/iar/cxarm` with `/iar/ewarmc-10.xx.x` (using the correct version information) in the aforementioned files.
 
-### IAR Build Tools for Arm for Arm v10.xx.x on Windows
+### IAR Build Tools for Arm v10.xx.x on Windows
 When installed on its default location, replace `/opt/iar/cxarm` with `/iar/cxarm-10.xx.x` (using the correct version information) in the aforementioned files.
